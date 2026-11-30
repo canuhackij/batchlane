@@ -5,7 +5,7 @@ Batchlane is a tiny, dependency-free JavaScript utility for running async work w
 ## Install
 
 ```bash
-npm install batchlane
+npm install github:canuhackij/batchlane
 ```
 
 Requires Node.js 18 or later.
